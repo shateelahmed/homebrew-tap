@@ -1,25 +1,25 @@
 class Jef < Formula
   desc "Run git operations across every first-level git repository of a directory"
   homepage "https://github.com/shateelahmed/jef#readme"
-  version "1.0.0-rc.1"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0-rc.1/jef-aarch64-apple-darwin.tar.xz"
-      sha256 "fe1f5712399cd4018f94591cd6b39103f00b20e54553560bb009334081e757aa"
+      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0/jef-aarch64-apple-darwin.tar.xz"
+      sha256 "03c20a1e1da1afde5827384e17fd6d69d0f8ae89edc34738c3c6ddb56e2d8711"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0-rc.1/jef-x86_64-apple-darwin.tar.xz"
-      sha256 "074a285699ead57fe231423bf324fb04637876c36aa940e3c69c9de0defa792a"
+      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0/jef-x86_64-apple-darwin.tar.xz"
+      sha256 "61fb76a44365160bf5ead8ff84ac17cdc0cf14ddc3eec4d6333ba08abfd8a9fb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0-rc.1/jef-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b687c198b6e0980371ab7a11009595d576b2e8a0b09dc52f96d933185ef54fb8"
+      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0/jef-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5e7306a06d8c5bd3642470ef5a9843c67a092cc67eb6b8f7ac851ae3a7ce5647"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0-rc.1/jef-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a9480eea939561fa925fe3fbf3abee8f4461a094e0b4d3a8dc430c84d303f9d1"
+      url "https://github.com/shateelahmed/jef/releases/download/v1.0.0/jef-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c7847c979be5ec2596b9168f84a9980d6724abe4fdcd5476fc12597b55d42179"
     end
   end
   license "MIT"
